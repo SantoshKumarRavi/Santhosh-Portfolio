@@ -209,7 +209,4 @@ body{font-family:'Inter',Arial,sans-serif}
 .project-share-button.is-copied,.project-share-button.is-copy-error{width:auto;padding:0 11px}
 .project-share-button.is-copied::after{content:"Copied"}
 .project-share-button.is-copy-error::after{content:"Copy failed"}
-.case-copy>.project-route-link,.result-copy>.project-route-link{display:inline-flex;align-items:center;gap:5px;margin-top:12px;padding-bottom:5px;border-bottom:1px solid #9dad9f;color:#294b3b;font-size:10px;font-weight:600}
-.project-route-link span{color:var(--orange)}
-.project-route-link:hover{color:#c94d25}
 @media(max-width:650px){.project-target{scroll-margin-top:126px}.personal-project-actions{gap:16px}}
