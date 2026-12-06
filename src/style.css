@@ -190,15 +190,13 @@ body{font-family:'Inter',Arial,sans-serif}
 .personal-projects{margin-top:0}
 .personal-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .personal-project-card{min-height:220px;padding:0 27px 23px;border:1px solid #d3d9d0;background:#f9f7f0;display:flex;flex-direction:column;align-items:flex-start}
-.personal-project-image{display:block;width:calc(100% + 54px);height:210px;max-width:none;margin:0 -27px 22px;object-fit:cover;border-bottom:1px solid #d3d9d0;background:#edf1eb}
-.ads-project-image{object-fit:cover;object-position:center 43%}
-.quick-copy-project-image{object-fit:cover;object-position:center top;background:#f2f5f2}
+.personal-project-visual{display:block;width:calc(100% + 54px);height:210px;max-width:none;margin:0 -27px 22px;object-fit:cover;border-bottom:1px solid #d3d9d0;background:#e4e8dc}
 .personal-project-card h3{margin:17px 0 8px;font-family:var(--display);font-size:23px;line-height:1.1;letter-spacing:-.045em;font-weight:600;color:var(--ink)}
 .personal-project-card p{margin:0;color:#4c5b51;font-size:13px;line-height:1.7;max-width:480px}
 .personal-project-card>a{margin-top:auto;padding-top:18px;color:#294b3b;font-size:11px;font-weight:600;border-bottom:1px solid #9dad9f;padding-bottom:5px}
 .personal-project-card>a span{color:var(--orange);padding-left:4px}
 .personal-project-card>a:hover{color:#c94d25}
-@media(max-width:650px){.personal-projects{margin-top:0}.personal-project-grid{grid-template-columns:1fr;gap:10px}.personal-project-card{min-height:190px;padding:0 21px 23px}.personal-project-image{width:calc(100% + 42px);height:190px;margin:0 -21px 20px}.personal-project-card h3{font-size:22px}.personal-project-card p{font-size:14px}}
+@media(max-width:650px){.personal-projects{margin-top:0}.personal-project-grid{grid-template-columns:1fr;gap:10px}.personal-project-card{min-height:190px;padding:0 21px 23px}.personal-project-visual{width:calc(100% + 42px);height:190px;margin:0 -21px 20px}.personal-project-card h3{font-size:22px}.personal-project-card p{font-size:14px}}
 .personal-projects+.case-study{margin-top:38px}
 .result-strip+.case-study{margin-top:20px}
 .project-target{scroll-margin-top:150px}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-agent catalog to video ad workflow</title>
+  <desc id="desc">Products are selected from a catalog, planned by agents, generated and checked, then assembled for human review.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#536c58" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#718875"/></marker>
+  </defs>
+  <rect width="1200" height="480" fill="#dce7dd"/><rect width="1200" height="480" fill="url(#grid)"/>
+  <text x="40" y="42" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#526b58">FROM PRODUCT CATALOG TO VIDEO ADS</text>
+  <text x="1160" y="42" text-anchor="end" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.4" fill="#708071">SELECT · PLAN · GENERATE · REVIEW</text>
+  <path d="M252 235H293M682 235H724M936 235H978" stroke="#718875" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="38" y="105" width="214" height="260" rx="5" fill="#f2f0e6" stroke="#a2b1a3"/>
+    <text x="60" y="137" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#718071">INPUT</text>
+    <text x="60" y="169" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#253b2e">Product catalog</text>
+    <rect x="60" y="193" width="170" height="42" rx="3" fill="#fff" stroke="#d3dbd1"/><circle cx="79" cy="214" r="7" fill="#a9bba9"/><path d="M96 208h118M96 219h73" stroke="#aeb9ad" stroke-width="3" stroke-linecap="round"/>
+    <rect x="60" y="245" width="170" height="42" rx="3" fill="#fff" stroke="#d3dbd1"/><circle cx="79" cy="266" r="7" fill="#d5b598"/><path d="M96 260h118M96 271h73" stroke="#aeb9ad" stroke-width="3" stroke-linecap="round"/>
+    <rect x="60" y="297" width="170" height="42" rx="3" fill="#fff" stroke="#d3dbd1"/><circle cx="79" cy="318" r="7" fill="#91a8b0"/><path d="M96 312h118M96 323h73" stroke="#aeb9ad" stroke-width="3" stroke-linecap="round"/>
+    <text x="60" y="351" font-family="Arial,sans-serif" font-size="13" fill="#708071">Products, details, and images</text>
+  </g>
+  <g>
+    <rect x="294" y="105" width="388" height="260" rx="5" fill="#e9eee6" stroke="#a2b1a3"/>
+    <text x="317" y="137" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#718071">AGENT PLANNING</text>
+    <text x="317" y="169" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#253b2e">Shape each reel</text>
+    <rect x="317" y="190" width="342" height="43" rx="3" fill="#f7f6ef" stroke="#c4d0c4"/><circle cx="339" cy="211" r="11" fill="#294b3b"/><text x="339" y="215" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">1</text><text x="360" y="207" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#354b3b">Planner</text><text x="360" y="222" font-family="Arial,sans-serif" font-size="13" fill="#708071">Selects products for the batch</text>
+    <rect x="317" y="243" width="342" height="43" rx="3" fill="#f7f6ef" stroke="#c4d0c4"/><circle cx="339" cy="264" r="11" fill="#294b3b"/><text x="339" y="268" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">2</text><text x="360" y="260" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#354b3b">Director</text><text x="360" y="275" font-family="Arial,sans-serif" font-size="13" fill="#708071">Plans a hook, hero, and call to action</text>
+    <rect x="317" y="296" width="342" height="43" rx="3" fill="#f7f6ef" stroke="#c4d0c4"/><circle cx="339" cy="317" r="11" fill="#294b3b"/><text x="339" y="321" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">3</text><text x="360" y="313" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#354b3b">Budget + visual check</text><text x="360" y="328" font-family="Arial,sans-serif" font-size="13" fill="#708071">Chooses motion and checks the result</text>
+  </g>
+  <g>
+    <rect x="725" y="105" width="211" height="260" rx="5" fill="#f2f0e6" stroke="#a2b1a3"/>
+    <text x="747" y="137" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#718071">BACKGROUND JOB</text>
+    <text x="747" y="169" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#253b2e">Build the reel</text>
+    <circle cx="830" cy="247" r="54" fill="#e0e8dc" stroke="#a4b7a5" stroke-width="2"/><circle cx="830" cy="247" r="37" fill="#f5f3e9" stroke="#c4d0c4" stroke-width="8" stroke-dasharray="170 62" transform="rotate(-90 830 247)"/><path d="m817 247 9 9 19-22" fill="none" stroke="#294b3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="830" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#536b57">GENERATE + ASSEMBLE</text>
+    <text x="830" y="344" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#708071">Progress stays visible</text>
+  </g>
+  <g>
+    <rect x="979" y="105" width="183" height="260" rx="5" fill="#294b3b"/>
+    <text x="1001" y="137" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#c4d5c4">HUMAN REVIEW</text>
+    <text x="1001" y="169" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#f7f4e9">Review reels</text>
+    <rect x="1001" y="193" width="59" height="113" rx="4" fill="#f3f1e7"/><rect x="1067" y="193" width="73" height="113" rx="4" fill="#e3e9dc"/>
+    <path d="M1012 215h37M1012 223h25M1012 281h37" stroke="#8b9d8d" stroke-width="3" stroke-linecap="round"/><circle cx="1030" cy="257" r="10" fill="#294b3b"/><path d="m1027 251 8 6-8 6Z" fill="#f4f1e7"/>
+    <path d="M1078 216h50M1078 224h38M1078 281h50" stroke="#91a391" stroke-width="3" stroke-linecap="round"/><circle cx="1102" cy="257" r="10" fill="#294b3b"/><path d="m1099 251 8 6-8 6Z" fill="#f4f1e7"/>
+    <text x="1001" y="336" font-family="Arial,sans-serif" font-size="13" fill="#d2ddcf">Short drafts, ready to assess</text>
+  </g>
+  <path d="M38 401h1124" stroke="#9eae9f" stroke-width="1"/>
+  <text x="40" y="432" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.2" fill="#627362">LESS MANUAL ASSEMBLY</text>
+  <text x="1160" y="432" text-anchor="end" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.2" fill="#627362">MORE AD CONCEPTS TO REVIEW</text>
+</svg>
