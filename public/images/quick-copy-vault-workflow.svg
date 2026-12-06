@@ -38,9 +38,9 @@
     <text x="952" y="140" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#c4d5c4">04 / REUSE</text>
     <text x="952" y="172" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#f7f4e9">Copy it anywhere</text>
     <rect x="952" y="198" width="187" height="78" rx="4" fill="#f5f3e9"/><text x="968" y="221" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#344a3a">Intro email</text><path d="M968 237h152M968 249h137M968 261h88" stroke="#aeb9ad" stroke-width="3" stroke-linecap="round"/>
-    <rect x="952" y="291" width="88" height="35" rx="4" fill="#8ab395"/><rect x="967" y="301" width="12" height="14" rx="2" fill="none" stroke="#294b3b" stroke-width="1.5"/><path d="M971 298h12a2 2 0 0 1 2 2v11" fill="none" stroke="#294b3b" stroke-width="1.5"/><text x="1014" y="313" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#203d2d">COPY</text>
-    <path d="M1054 309h26" stroke="#c4d5c4" stroke-width="2" marker-end="url(#arrow)"/><rect x="1090" y="291" width="49" height="35" rx="3" fill="#f5f3e9"/><path d="M1099 302h31M1099 309h24M1099 316h17" stroke="#93a292" stroke-width="2" stroke-linecap="round"/>
-    <text x="952" y="345" font-family="Arial,sans-serif" font-size="13" fill="#d2ddcf">Ready to paste into your next task</text>
+    <rect x="952" y="291" width="92" height="35" rx="4" fill="#8ab395"/><rect x="966" y="301" width="12" height="14" rx="2" fill="none" stroke="#294b3b" stroke-width="1.5"/><path d="M970 298h12a2 2 0 0 1 2 2v11" fill="none" stroke="#294b3b" stroke-width="1.5"/><text x="990" y="313" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#203d2d">COPY</text>
+    <path d="M1051 309h19" stroke="#c4d5c4" stroke-width="2" marker-end="url(#arrow)"/><rect x="1080" y="291" width="59" height="35" rx="3" fill="#f5f3e9"/><path d="M1088 302h42M1088 309h34M1088 316h25" stroke="#93a292" stroke-width="2" stroke-linecap="round"/>
+    <text x="952" y="345" font-family="Arial,sans-serif" font-size="12" fill="#d2ddcf">Ready to paste anywhere</text>
   </g>
   <path d="M39 401h1122" stroke="#a4b2a2" stroke-width="1"/>
   <text x="40" y="432" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.2" fill="#627362">LESS RETYPING</text>

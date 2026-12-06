@@ -8,7 +8,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <header class="topbar">
     <a class="wordmark" href="#top" aria-label="Santhosh Kumar, home">SK<span>/</span></a>
     <nav class="main-nav" id="primary-navigation" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
-    <div class="header-contact"><div class="social-links" aria-label="Social profiles"><a class="header-social" href="https://github.com/SantoshKumarRavi" target="_blank" rel="noreferrer" title="GitHub" aria-label="GitHub (opens in a new tab)"><span class="social-short" aria-hidden="true"><svg class="github-mark" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.63 2.42 3.43 1.82.1-.73.4-1.23.7-1.51-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.16-2.99-.12-.28-.5-1.42.11-2.95 0 0 .95-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.16 1.77 1.16 2.99 0 4.27-2.61 5.21-5.09 5.49.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></span><span class="social-full">GitHub ↗</span></a><a class="header-social" href="https://www.linkedin.com/in/santhosh-kumar-r-497233207" target="_blank" rel="noreferrer" title="LinkedIn" aria-label="LinkedIn (opens in a new tab)"><span class="social-short social-linkedin" aria-hidden="true"><svg class="linkedin-mark" viewBox="0 0 24 24"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.34H4.98V9.02h2.95v9.32ZM6.46 7.75a1.71 1.71 0 1 1 .02-3.42 1.71 1.71 0 0 1-.02 3.42Zm11.88 10.59h-2.94v-4.53c0-1.08-.02-2.46-1.5-2.46-1.5 0-1.73 1.17-1.73 2.38v4.61H9.23V9.02h2.82v1.27h.04c.39-.73 1.35-1.5 2.78-1.5 2.97 0 3.51 1.95 3.51 4.49v5.06Z"/></svg></span><span class="social-full">LinkedIn ↗</span></a></div><a class="phone-link" href="tel:+918428497261" title="Call Santhosh" aria-label="Call Santhosh at +91 84284 97261"><svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"/></svg><span class="phone-number">+91 84284 97261</span></a><a class="email-link" href="mailto:drsanthosh1997@gmail.com" title="Email Santhosh" aria-label="Email Santhosh at drsanthosh1997@gmail.com"><svg class="email-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17v13h-17zM4 6l8 7 8-7"/></svg><span class="email-label">Email ${arrow}</span></a></div>
+    <div class="header-contact"><div class="social-links" aria-label="Social profiles"><a class="header-social" href="https://github.com/SantoshKumarRavi" target="_blank" rel="noreferrer" title="GitHub" aria-label="GitHub (opens in a new tab)"><span class="social-short" aria-hidden="true"><svg class="github-mark" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.63 2.42 3.43 1.82.1-.73.4-1.23.7-1.51-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.16-2.99-.12-.28-.5-1.42.11-2.95 0 0 .95-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.16 1.77 1.16 2.99 0 4.27-2.61 5.21-5.09 5.49.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></span><span class="social-full">GitHub ↗</span></a><a class="header-social" href="https://www.linkedin.com/in/santhosh-kumar-r-497233207" target="_blank" rel="noreferrer" title="LinkedIn" aria-label="LinkedIn (opens in a new tab)"><span class="social-short social-linkedin" aria-hidden="true"><svg class="linkedin-mark" viewBox="0 0 24 24"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.34H4.98V9.02h2.95v9.32ZM6.46 7.75a1.71 1.71 0 1 1 .02-3.42 1.71 1.71 0 0 1-.02-3.42Zm11.88 10.59h-2.94v-4.53c0-1.08-.02-2.46-1.5-2.46-1.5 0-1.73 1.17-1.73 2.38v4.61H9.23V9.02h2.82v1.27h.04c.39-.73 1.35-1.5 2.78-1.5 2.97 0 3.51 1.95 3.51 4.49v5.06Z"/></svg></span><span class="social-full">LinkedIn ↗</span></a></div><a class="phone-link" href="tel:+918428497261" title="Call Santhosh" aria-label="Call Santhosh at +91 84284 97261"><svg class="phone-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.2Z"/></svg><span class="phone-number">+91 84284 97261</span></a><a class="email-link" href="mailto:drsanthosh1997@gmail.com" title="Email Santhosh" aria-label="Email Santhosh at drsanthosh1997@gmail.com"><svg class="email-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17v13h-17zM4 6l8 7 8-7"/></svg><span class="email-label">Email ${arrow}</span></a><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </header>
   <div class="availability"><span class="availability-dot"></span><strong>OPEN TO WORK</strong><span class="availability-copy">LOOKING FOR OPPORTUNITIES</span></div>
@@ -100,6 +100,29 @@ window.addEventListener('scroll', updateBackToTop, { passive: true })
 updateBackToTop()
 
 const topbar = document.querySelector<HTMLElement>('.topbar')!
+const themeToggle = document.querySelector<HTMLButtonElement>('.theme-toggle')!
+const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')!
+const applyTheme = (theme: 'dark' | 'light') => {
+  document.documentElement.dataset.theme = theme
+  const nextTheme = theme === 'dark' ? 'light' : 'dark'
+  themeToggle.setAttribute('aria-label', `Switch to ${nextTheme} mode`)
+  themeToggle.title = `Switch to ${nextTheme} mode`
+  themeToggle.innerHTML = theme === 'dark'
+    ? '<svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>'
+    : '<svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/></svg>'
+  themeColor.content = theme === 'dark' ? '#111914' : '#f4f1e9'
+}
+try {
+  const savedTheme = localStorage.getItem('portfolio-theme')
+  applyTheme(savedTheme === 'light' ? 'light' : 'dark')
+} catch {
+  applyTheme('dark')
+}
+themeToggle.addEventListener('click', () => {
+  const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+  applyTheme(nextTheme)
+  try { localStorage.setItem('portfolio-theme', nextTheme) } catch { /* Theme still changes for this visit. */ }
+})
 const menuToggle = document.querySelector<HTMLButtonElement>('.menu-toggle')!
 const closeMenu = () => {
   topbar.classList.remove('menu-open')
