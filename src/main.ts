@@ -36,16 +36,16 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 
     <section class="work-section section-wrap" id="projects">
       <div class="section-heading"><div><div class="eyebrow section-kicker">01 / SELECTED PROJECTS</div><h2>Engineering measured<br>in <em>what it enables.</em></h2></div><p>Systems that solve practical problems, support real people, and keep working as they grow.</p></div>
-      <article class="case-study case-ai"><div class="case-visual ai-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>01 / APPLIED AI</span></div><div class="ai-diagram" aria-label="Illustration of a secured knowledge retrieval flow"><div class="diagram-source">PRIVATE<br>KNOWLEDGE</div><div class="diagram-flow flow-one"></div><div class="diagram-engine"><span>RAG</span></div><div class="diagram-flow flow-two"></div><div class="diagram-answer">GROUNDED<br>ANSWERS</div><span class="diagram-point point-one"></span><span class="diagram-point point-two"></span></div><div class="visual-caption">RETRIEVAL-AUGMENTED GENERATION / MONGODB VECTOR SEARCH</div></div>
-        <div class="case-copy"><div class="case-index">01 <span>/</span> AI SYSTEMS</div><h3>AI assistant &amp;<br>knowledge retrieval</h3><p class="case-lede">Helped teams find reliable answers across their organization’s knowledge.</p><div class="case-scale"><strong>16.1K+</strong><span>users<br>11.6K+ organizations</span></div><p class="case-detail">Architected the core system design and built a retrieval-augmented generation pipeline with MongoDB vector search. Led the technical workstream for Google CASA Tier 2 security certification.</p><div class="tag-list"><span>RAG</span><span>MongoDB Vector Search</span><span>OAuth 2.0</span><span>Google CASA Tier 2</span></div></div>
+      <article class="case-study case-ai project-target" id="project-hana-ai"><div class="case-visual ai-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>01 / APPLIED AI</span></div><div class="ai-diagram" aria-label="Illustration of a secured knowledge retrieval flow"><div class="diagram-source">PRIVATE<br>KNOWLEDGE</div><div class="diagram-flow flow-one"></div><div class="diagram-engine"><span>RAG</span></div><div class="diagram-flow flow-two"></div><div class="diagram-answer">GROUNDED<br>ANSWERS</div><span class="diagram-point point-one"></span><span class="diagram-point point-two"></span></div><div class="visual-caption">RETRIEVAL-AUGMENTED GENERATION / MONGODB VECTOR SEARCH</div></div>
+        <div class="case-copy"><div class="case-index">01 <span>/</span> AI SYSTEMS</div><h3>AI assistant &amp;<br>knowledge retrieval</h3><p class="case-lede">Helped teams find reliable answers across their organization’s knowledge.</p><div class="case-scale"><strong>16.1K+</strong><span>users<br>11.6K+ organizations</span></div><p class="case-detail">Architected the core system design and built a retrieval-augmented generation pipeline with MongoDB vector search. Led the technical workstream for Google CASA Tier 2 security certification.</p><div class="tag-list"><span>RAG</span><span>MongoDB Vector Search</span><span>OAuth 2.0</span><span>Google CASA Tier 2</span></div><a class="project-route-link" href="/projects/hana-ai">Open Hana project page <span aria-hidden="true">↗</span></a></div>
       </article>
-      <article class="case-study case-iot"><div class="case-visual iot-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>02 / CONNECTED SYSTEMS</span></div><div class="city-network" aria-label="Illustration of a connected city network"><svg viewBox="0 0 600 390" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-12 80 100 110l85-53 97 54 101-78 71 73 158-22M-15 175l140-26 78 72 80-42 102 51 72-88 162 18M-10 296l95-49 97 39 75-67 97 72 103-42 149 52M55-5l34 127-44 83 69 186M191-8l-12 87 45 112-17 88 65 111M335-7l-14 106 48 70-15 105 57 117M466-8l-18 84 31 85-21 80 58 117"/></svg><span class="city-hub hub-one">MQTT</span><span class="city-hub hub-two">IoT</span><span class="city-hub hub-three">IoT</span><div class="city-center"><span>80+</span><small>CITIES</small></div></div><div class="visual-caption">MQTT / REAL-TIME DEVICE COMMUNICATION</div></div>
-        <div class="case-copy"><div class="case-index">02 <span>/</span> CONNECTED MOBILITY</div><h3>Power sharing,<br>connected at scale</h3><p class="case-lede">Reliable access to mobile charging, built into the everyday city.</p><div class="case-scale"><strong>260K+</strong><span>users across<br>80+ cities</span></div><p class="case-detail">Architected the platform system design supporting 600+ stations and more than 400K rental hours. Implemented MQTT-based communication for real-time exchange with IoT devices.</p><div class="tag-list"><span>MQTT</span><span>IoT</span><span>Node.js</span><span>Cloud systems</span></div></div>
+      <article class="case-study case-iot project-target" id="project-juice"><div class="case-visual iot-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>02 / CONNECTED SYSTEMS</span></div><div class="city-network" aria-label="Illustration of a connected city network"><svg viewBox="0 0 600 390" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-12 80 100 110l85-53 97 54 101-78 71 73 158-22M-15 175l140-26 78 72 80-42 102 51 72-88 162 18M-10 296l95-49 97 39 75-67 97 72 103-42 149 52M55-5l34 127-44 83 69 186M191-8l-12 87 45 112-17 88 65 111M335-7l-14 106 48 70-15 105 57 117M466-8l-18 84 31 85-21 80 58 117"/></svg><span class="city-hub hub-one">MQTT</span><span class="city-hub hub-two">IoT</span><span class="city-hub hub-three">IoT</span><div class="city-center"><span>80+</span><small>CITIES</small></div></div><div class="visual-caption">MQTT / REAL-TIME DEVICE COMMUNICATION</div></div>
+        <div class="case-copy"><div class="case-index">02 <span>/</span> CONNECTED MOBILITY</div><h3>Power sharing,<br>connected at scale</h3><p class="case-lede">Reliable access to mobile charging, built into the everyday city.</p><div class="case-scale"><strong>260K+</strong><span>users across<br>80+ cities</span></div><p class="case-detail">Architected the platform system design supporting 600+ stations and more than 400K rental hours. Implemented MQTT-based communication for real-time exchange with IoT devices.</p><div class="tag-list"><span>MQTT</span><span>IoT</span><span>Node.js</span><span>Cloud systems</span></div><a class="project-route-link" href="/projects/juice">Open Juice project page <span aria-hidden="true">↗</span></a></div>
       </article>
-      <article class="result-strip"><div class="result-figure"><span>≈</span>50<span class="result-unit">%</span></div><div class="result-copy"><div class="case-index">03 / SEARCH PERFORMANCE</div><h3>Fewer passes. Faster retrieval.</h3><p>Replaced an iterative, multi-pass legal citation retrieval process with a single direct-search approach, cutting retrieval time by approximately 50%.</p></div><div class="result-note">MEASURED<br>IMPROVEMENT</div></article>
-      <div class="personal-projects"><div class="eyebrow section-kicker">04 / INDEPENDENT PROJECTS</div><div class="personal-project-grid">
-        <article class="personal-project-card"><div class="case-index">ASYNC VIDEO WORKFLOW</div><h3>Multi-Agent Ads Creation</h3><p>Turns product catalogs into short vertical video ads through an asynchronous workflow. Users can follow job progress and review generated videos when they are ready.</p><a href="https://github.com/SantoshKumarRavi/Multi-Agent-For-Ads-Creation" target="_blank" rel="noreferrer" aria-label="View Multi-Agent Ads Creation on GitHub">View project on GitHub <span aria-hidden="true">↗</span></a></article>
-        <article class="personal-project-card"><div class="case-index">LOCAL-FIRST CHROME TOOL</div><h3>Quick Copy Vault</h3><p>A Chrome side panel for saving, finding, and copying reusable text, with tags, voice search, and backup/restore.</p><a href="https://github.com/SantoshKumarRavi/Quick-Copy-Chrome-Extension" target="_blank" rel="noreferrer" aria-label="View Quick Copy Vault on GitHub">View project on GitHub <span aria-hidden="true">↗</span></a></article>
+      <article class="result-strip project-target" id="project-legal-search"><div class="result-figure"><span>≈</span>50<span class="result-unit">%</span></div><div class="result-copy"><div class="case-index">03 / SEARCH PERFORMANCE</div><h3>Fewer passes. Faster retrieval.</h3><p>Replaced an iterative, multi-pass legal citation retrieval process with a single direct-search approach, cutting retrieval time by approximately 50%.</p><a class="project-route-link" href="/projects/legal-search">Open retrieval project page <span aria-hidden="true">↗</span></a></div><div class="result-note">MEASURED<br>IMPROVEMENT</div></article>
+      <div class="personal-projects"><div class="eyebrow section-kicker">INDEPENDENT PROJECTS</div><div class="personal-project-grid">
+        <article class="personal-project-card project-target" id="project-multi-agent-ads"><div class="case-index">VIDEO AD WORKFLOW</div><h3><a href="/projects/multi-agent-ads-creation">Multi-Agent Ads Creation</a></h3><p>Converts product catalogs into short video ads in the background, tracks each job's progress, and lets users review the finished videos.</p><div class="personal-project-actions"><a href="/projects/multi-agent-ads-creation" aria-label="Open the Multi-Agent Ads Creation project page">Open project page <span aria-hidden="true">↗</span></a><a href="https://github.com/SantoshKumarRavi/Multi-Agent-For-Ads-Creation" target="_blank" rel="noreferrer" aria-label="View Multi-Agent Ads Creation on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></article>
+        <article class="personal-project-card project-target" id="project-quick-copy"><div class="case-index">REUSABLE TEXT TOOL</div><h3><a href="/projects/quick-copy-vault">Quick Copy Vault</a></h3><p>A Chrome side panel for saving, finding, and copying reusable text, with tags, voice search, and backup/restore.</p><div class="personal-project-actions"><a href="/projects/quick-copy-vault" aria-label="Open the Quick Copy Vault project page">Open project page <span aria-hidden="true">↗</span></a><a href="https://github.com/SantoshKumarRavi/Quick-Copy-Chrome-Extension" target="_blank" rel="noreferrer" aria-label="View Quick Copy Vault on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></article>
       </div></div>
     </section>
 
@@ -110,3 +110,52 @@ document.querySelectorAll<HTMLAnchorElement>('.main-nav a').forEach((link) => li
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeMenu()
 })
+
+const projectRoutes: Record<string, { elementId: string; title: string; description: string }> = {
+  'hana-ai': {
+    elementId: 'project-hana-ai',
+    title: 'Hana AI Assistant',
+    description: 'An AI assistant and knowledge retrieval system serving 16.1K+ users across 11.6K+ organizations.',
+  },
+  juice: {
+    elementId: 'project-juice',
+    title: 'Juice Power Sharing',
+    description: 'A connected power-sharing platform serving 260K+ users across 80+ cities.',
+  },
+  'legal-search': {
+    elementId: 'project-legal-search',
+    title: 'Legal Citation Search',
+    description: 'A direct-search improvement that cut legal citation retrieval time by approximately 50%.',
+  },
+  'multi-agent-ads-creation': {
+    elementId: 'project-multi-agent-ads',
+    title: 'Multi-Agent Ads Creation',
+    description: 'A background workflow that turns product catalogs into short video ads with progress tracking and review.',
+  },
+  'quick-copy-vault': {
+    elementId: 'project-quick-copy',
+    title: 'Quick Copy Vault',
+    description: 'A Chrome side panel for finding and reusing saved text, with voice search and backup/restore.',
+  },
+}
+
+const projectSlug = window.location.pathname.match(/^\/projects\/([^/]+)\/?$/)?.[1]
+const selectedProject = projectSlug ? projectRoutes[projectSlug] : undefined
+
+if (selectedProject) {
+  const projectUrl = new URL(`/projects/${projectSlug}`, window.location.origin).href
+  document.title = `${selectedProject.title} | Santhosh Kumar R`
+  document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute('content', selectedProject.description)
+  document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.setAttribute('href', projectUrl)
+  document.querySelector<HTMLMetaElement>('meta[property="og:url"]')?.setAttribute('content', projectUrl)
+  document.querySelector<HTMLMetaElement>('meta[property="og:title"]')?.setAttribute('content', document.title)
+  document.querySelector<HTMLMetaElement>('meta[property="og:description"]')?.setAttribute('content', selectedProject.description)
+  document.querySelector<HTMLMetaElement>('meta[name="twitter:title"]')?.setAttribute('content', document.title)
+  document.querySelector<HTMLMetaElement>('meta[name="twitter:description"]')?.setAttribute('content', selectedProject.description)
+
+  void document.fonts.ready.then(() => {
+    requestAnimationFrame(() => {
+      document.getElementById(selectedProject.elementId)?.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior })
+    })
+  })
+}
