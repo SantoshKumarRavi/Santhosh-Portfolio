@@ -201,7 +201,14 @@ body{font-family:'Inter',Arial,sans-serif}
 @media(max-width:650px){.personal-projects{margin-top:0}.personal-project-grid{grid-template-columns:1fr;gap:14px}.personal-project-card{min-height:0}.personal-project-visual{height:clamp(200px,58vw,300px)}.personal-project-content{min-height:190px;padding:25px 21px 23px}.personal-project-card h3{font-size:22px}.personal-project-card p{font-size:14px}}
 .personal-projects+.case-study{margin-top:38px}
 .result-strip+.case-study{margin-top:20px}
-.project-target{scroll-margin-top:150px}
+.project-target{position:relative;scroll-margin-top:150px}
+.project-share-button{position:absolute;top:15px;right:15px;z-index:5;display:inline-flex;align-items:center;justify-content:center;gap:7px;width:38px;height:38px;padding:0;border:1px solid #c6d0c6;border-radius:22px;background:rgba(249,247,240,.96);color:#294b3b;cursor:pointer;box-shadow:0 2px 8px rgba(24,42,36,.08);transition:width .18s,background .18s,transform .18s}
+.project-share-button:hover{background:#e8eee5;transform:translateY(-1px)}
+.project-share-button svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.project-share-button::after{content:"";font-size:10px;font-weight:600;white-space:nowrap}
+.project-share-button.is-copied,.project-share-button.is-copy-error{width:auto;padding:0 11px}
+.project-share-button.is-copied::after{content:"Copied"}
+.project-share-button.is-copy-error::after{content:"Copy failed"}
 .case-copy>.project-route-link,.result-copy>.project-route-link{display:inline-flex;align-items:center;gap:5px;margin-top:12px;padding-bottom:5px;border-bottom:1px solid #9dad9f;color:#294b3b;font-size:10px;font-weight:600}
 .project-route-link span{color:var(--orange)}
 .project-route-link:hover{color:#c94d25}

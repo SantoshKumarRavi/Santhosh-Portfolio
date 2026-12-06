@@ -1,6 +1,7 @@
 import './style.css'
 
 const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>'
+const projectShareButton = (slug: string, title: string) => `<button class="project-share-button" type="button" data-project-share="${slug}" aria-label="Copy link to ${title}" title="Copy project link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button>`
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,19 +39,19 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <div class="section-heading"><div><div class="eyebrow section-kicker">01 / SELECTED PROJECTS</div><h2>Engineering measured<br>in <em>what it enables.</em></h2></div><p>Systems that solve practical problems, support real people, and keep working as they grow.</p></div>
 
       <div class="personal-projects"><div class="eyebrow section-kicker">01 &amp; 02 / INDEPENDENT PROJECTS</div><div class="personal-project-grid">
-        <article class="personal-project-card project-target" id="project-multi-agent-ads"><img class="personal-project-visual" src="/images/multi-agent-ads-workflow.svg" alt="Workflow: a product catalog is selected and planned by agents, turned into video reels, checked, and sent for review" loading="lazy"><div class="personal-project-content"><div class="case-index">01 / VIDEO AD WORKFLOW</div><h3>Multi-Agent Ads Creation</h3><p>Turns a product catalog into short ad reels: agents select products and plan scenes, then generate and check videos for people to review.</p><div class="personal-project-actions"><a href="https://github.com/SantoshKumarRavi/Multi-Agent-For-Ads-Creation" target="_blank" rel="noreferrer" aria-label="View Multi-Agent Ads Creation on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></div></article>
-        <article class="personal-project-card project-target" id="project-quick-copy"><img class="personal-project-visual" src="/images/quick-copy-vault-workflow.svg" alt="Workflow: save reusable text in a local vault, organize it with tags, search, and copy it when needed" loading="lazy"><div class="personal-project-content"><div class="case-index">02 / REUSABLE TEXT TOOL</div><h3>Quick Copy Vault Chrome Extension</h3><p>Save routine text once, organize it with tags, then find and copy it from a Chrome side panel. Saved items stay in the browser profile.</p><div class="personal-project-actions"><a href="https://github.com/SantoshKumarRavi/Quick-Copy-Chrome-Extension" target="_blank" rel="noreferrer" aria-label="View Quick Copy Vault Chrome Extension on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></div></article>
+        <article class="personal-project-card project-target" id="project-multi-agent-ads">${projectShareButton('multi-agent-ads-creation', 'Multi-Agent Ads Creation')}<img class="personal-project-visual" src="/images/multi-agent-ads-workflow.svg" alt="Workflow: a product catalog is selected and planned by agents, turned into video reels, checked, and sent for review" loading="lazy"><div class="personal-project-content"><div class="case-index">01 / VIDEO AD WORKFLOW</div><h3>Multi-Agent Ads Creation</h3><p>Turns a product catalog into short ad reels: agents select products and plan scenes, then generate and check videos for people to review.</p><div class="personal-project-actions"><a href="https://github.com/SantoshKumarRavi/Multi-Agent-For-Ads-Creation" target="_blank" rel="noreferrer" aria-label="View Multi-Agent Ads Creation on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></div></article>
+        <article class="personal-project-card project-target" id="project-quick-copy">${projectShareButton('quick-copy-vault', 'Quick Copy Vault Chrome Extension')}<img class="personal-project-visual" src="/images/quick-copy-vault-workflow.svg" alt="Workflow: save reusable text in a local vault, organize it with tags, search, and copy it when needed" loading="lazy"><div class="personal-project-content"><div class="case-index">02 / REUSABLE TEXT TOOL</div><h3>Quick Copy Vault Chrome Extension</h3><p>Save routine text once, organize it with tags, then find and copy it from a Chrome side panel. Saved items stay in the browser profile.</p><div class="personal-project-actions"><a href="https://github.com/SantoshKumarRavi/Quick-Copy-Chrome-Extension" target="_blank" rel="noreferrer" aria-label="View Quick Copy Vault Chrome Extension on GitHub">GitHub repo <span aria-hidden="true">↗</span></a></div></div></article>
       </div></div>
 
-      <article class="case-study case-iot project-target" id="project-juice"><div class="case-visual iot-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>03 / CONNECTED SYSTEMS</span></div><div class="city-network" aria-label="Illustration of a connected city network"><svg viewBox="0 0 600 390" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-12 80 100 110l85-53 97 54 101-78 71 73 158-22M-15 175l140-26 78 72 80-42 102 51 72-88 162 18M-10 296l95-49 97 39 75-67 97 72 103-42 149 52M55-5l34 127-44 83 69 186M191-8l-12 87 45 112-17 88 65 111M335-7l-14 106 48 70-15 105 57 117M466-8l-18 84 31 85-21 80 58 117"/></svg><span class="city-hub hub-one">MQTT</span><span class="city-hub hub-two">IoT</span><span class="city-hub hub-three">IoT</span><div class="city-center"><span>80+</span><small>CITIES</small></div></div><div class="visual-caption">MQTT / REAL-TIME DEVICE COMMUNICATION</div></div>
+      <article class="case-study case-iot project-target" id="project-juice">${projectShareButton('juice', 'Juice Power Sharing')}<div class="case-visual iot-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>03 / CONNECTED SYSTEMS</span></div><div class="city-network" aria-label="Illustration of a connected city network"><svg viewBox="0 0 600 390" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-12 80 100 110l85-53 97 54 101-78 71 73 158-22M-15 175l140-26 78 72 80-42 102 51 72-88 162 18M-10 296l95-49 97 39 75-67 97 72 103-42 149 52M55-5l34 127-44 83 69 186M191-8l-12 87 45 112-17 88 65 111M335-7l-14 106 48 70-15 105 57 117M466-8l-18 84 31 85-21 80 58 117"/></svg><span class="city-hub hub-one">MQTT</span><span class="city-hub hub-two">IoT</span><span class="city-hub hub-three">IoT</span><div class="city-center"><span>80+</span><small>CITIES</small></div></div><div class="visual-caption">MQTT / REAL-TIME DEVICE COMMUNICATION</div></div>
         <div class="case-copy"><div class="case-index">03 <span>/</span> CONNECTED MOBILITY</div><h3>Power sharing,<br>connected at scale</h3><p class="case-lede">Reliable access to mobile charging, built into the everyday city.</p><div class="case-scale"><strong>260K+</strong><span>users across<br>80+ cities</span></div><p class="case-detail">Architected the platform system design supporting 600+ stations and more than 400K rental hours. Implemented MQTT-based communication for real-time exchange with IoT devices.</p><div class="tag-list"><span>MQTT</span><span>IoT</span><span>Node.js</span><span>Cloud systems</span></div><a class="project-route-link" href="/projects/juice">Open Juice project page <span aria-hidden="true">↗</span></a></div>
       </article>
 
-      <article class="case-study case-ai project-target" id="project-hana-ai"><div class="case-visual ai-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>04 / APPLIED AI</span></div><div class="ai-diagram" aria-label="Illustration of a secured knowledge retrieval flow"><div class="diagram-source">PRIVATE<br>KNOWLEDGE</div><div class="diagram-flow flow-one"></div><div class="diagram-engine"><span>RAG</span></div><div class="diagram-flow flow-two"></div><div class="diagram-answer">GROUNDED<br>ANSWERS</div><span class="diagram-point point-one"></span><span class="diagram-point point-two"></span></div><div class="visual-caption">RETRIEVAL-AUGMENTED GENERATION / MONGODB VECTOR SEARCH</div></div>
+      <article class="case-study case-ai project-target" id="project-hana-ai">${projectShareButton('hana-ai', 'AI Assistant and RAG')}<div class="case-visual ai-visual"><div class="case-topline"><span>HANABI TECHNOLOGIES</span><span>04 / APPLIED AI</span></div><div class="ai-diagram" aria-label="Illustration of a secured knowledge retrieval flow"><div class="diagram-source">PRIVATE<br>KNOWLEDGE</div><div class="diagram-flow flow-one"></div><div class="diagram-engine"><span>RAG</span></div><div class="diagram-flow flow-two"></div><div class="diagram-answer">GROUNDED<br>ANSWERS</div><span class="diagram-point point-one"></span><span class="diagram-point point-two"></span></div><div class="visual-caption">RETRIEVAL-AUGMENTED GENERATION / MONGODB VECTOR SEARCH</div></div>
         <div class="case-copy"><div class="case-index">04 <span>/</span> AI SYSTEMS</div><h3>AI assistant &amp;<br>knowledge retrieval</h3><p class="case-lede">Helped teams find reliable answers across their organization’s knowledge.</p><div class="case-scale"><strong>16.1K+</strong><span>users<br>11.6K+ organizations</span></div><p class="case-detail">Architected the core system design and built a retrieval-augmented generation pipeline with MongoDB vector search. Led the technical workstream for Google CASA Tier 2 security certification.</p><div class="tag-list"><span>RAG</span><span>MongoDB Vector Search</span><span>OAuth 2.0</span><span>Google CASA Tier 2</span></div><a class="project-route-link" href="/projects/hana-ai">Open Hana project page <span aria-hidden="true">↗</span></a></div>
       </article>
 
-      <article class="result-strip project-target" id="project-legal-search"><div class="result-figure"><span>≈</span>50<span class="result-unit">%</span></div><div class="result-copy"><div class="case-index">05 / SEARCH PERFORMANCE</div><h3>Fewer passes. Faster retrieval.</h3><p>Replaced an iterative, multi-pass legal citation retrieval process with a single direct-search approach, cutting retrieval time by approximately 50%.</p><a class="project-route-link" href="/projects/legal-search">Open retrieval project page <span aria-hidden="true">↗</span></a></div><div class="result-note">MEASURED<br>IMPROVEMENT</div></article>
+      <article class="result-strip project-target" id="project-legal-search">${projectShareButton('legal-search', 'Search Performance')}<div class="result-figure"><span>≈</span>50<span class="result-unit">%</span></div><div class="result-copy"><div class="case-index">05 / SEARCH PERFORMANCE</div><h3>Fewer passes. Faster retrieval.</h3><p>Replaced an iterative, multi-pass legal citation retrieval process with a single direct-search approach, cutting retrieval time by approximately 50%.</p><a class="project-route-link" href="/projects/legal-search">Open retrieval project page <span aria-hidden="true">↗</span></a></div><div class="result-note">MEASURED<br>IMPROVEMENT</div></article>
     </section>
 
     <section class="approach-section"><div class="section-wrap approach-grid"><div class="approach-intro"><div class="eyebrow section-kicker">02 / HOW I ENGINEER</div><h2>Make the hard parts<br><em>hold together.</em></h2><p>I work across the boundaries that make software dependable: data, security, integrations, and the interface people actually use.</p></div><div class="approach-list"><article><span>01</span><div><h3>Design for the full system</h3><p>Architecture that accounts for tenants, traffic, data, and change.</p></div></article><article><span>02</span><div><h3>Secure the everyday paths</h3><p>OAuth, role-based access, billing, and careful integration work.</p></div></article><article><span>03</span><div><h3>Build for imperfect conditions</h3><p>Connected devices, offline desktop workflows, and real networks.</p></div></article></div></div></section>
@@ -113,6 +114,43 @@ menuToggle.addEventListener('click', () => {
 document.querySelectorAll<HTMLAnchorElement>('.main-nav a').forEach((link) => link.addEventListener('click', closeMenu))
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeMenu()
+})
+
+document.querySelectorAll<HTMLButtonElement>('[data-project-share]').forEach((button) => {
+  const slug = button.dataset.projectShare
+  const initialLabel = button.getAttribute('aria-label') ?? 'Copy project link'
+  const url = slug ? new URL(`/projects/${slug}`, window.location.origin).href : ''
+  let resetTimer = 0
+
+  button.addEventListener('click', async () => {
+    if (!url) return
+    let copied = false
+    try {
+      await navigator.clipboard.writeText(url)
+      copied = true
+    } catch {
+      const fallback = document.createElement('textarea')
+      fallback.value = url
+      fallback.setAttribute('readonly', '')
+      fallback.style.position = 'fixed'
+      fallback.style.opacity = '0'
+      document.body.append(fallback)
+      fallback.select()
+      copied = document.execCommand('copy')
+      fallback.remove()
+    }
+
+    button.classList.toggle('is-copied', copied)
+    button.classList.toggle('is-copy-error', !copied)
+    button.setAttribute('aria-label', copied ? 'Project link copied' : 'Could not copy project link')
+    button.title = copied ? 'Project link copied' : 'Could not copy link; try again'
+    window.clearTimeout(resetTimer)
+    resetTimer = window.setTimeout(() => {
+      button.classList.remove('is-copied', 'is-copy-error')
+      button.setAttribute('aria-label', initialLabel)
+      button.title = 'Copy project link'
+    }, 1800)
+  })
 })
 
 const projectRoutes: Record<string, { elementId: string; title: string; description: string }> = {
