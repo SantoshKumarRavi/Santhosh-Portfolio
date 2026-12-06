@@ -205,8 +205,6 @@ body{font-family:'Inter',Arial,sans-serif}
 .case-copy>.project-route-link,.result-copy>.project-route-link{display:inline-flex;align-items:center;gap:5px;margin-top:12px;padding-bottom:5px;border-bottom:1px solid #9dad9f;color:#294b3b;font-size:10px;font-weight:600}
 .project-route-link span{color:var(--orange)}
 .project-route-link:hover{color:#c94d25}
-.personal-project-card h3>a{color:inherit}
-.personal-project-card h3>a:hover{color:#c94d25}
 .personal-project-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:auto;padding-top:18px}
 .personal-project-actions>a{padding-bottom:5px;border-bottom:1px solid #9dad9f;color:#294b3b;font-size:11px;font-weight:600}
 .personal-project-actions>a span{color:var(--orange);padding-left:4px}
