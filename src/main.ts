@@ -211,6 +211,7 @@ const projectSlug = window.location.pathname.match(/^\/projects\/([^/]+)\/?$/)?.
 const selectedProject = projectSlug ? projectRoutes[projectSlug] : undefined
 
 if (selectedProject) {
+  window.history.scrollRestoration = 'manual'
   const projectUrl = new URL(`/projects/${projectSlug}`, window.location.origin).href
   document.title = `${selectedProject.title} | Santhosh Kumar R`
   document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute('content', selectedProject.description)
@@ -221,9 +222,32 @@ if (selectedProject) {
   document.querySelector<HTMLMetaElement>('meta[name="twitter:title"]')?.setAttribute('content', document.title)
   document.querySelector<HTMLMetaElement>('meta[name="twitter:description"]')?.setAttribute('content', selectedProject.description)
 
-  void document.fonts.ready.then(() => {
-    requestAnimationFrame(() => {
-      document.getElementById(selectedProject.elementId)?.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior })
+  const target = document.getElementById(selectedProject.elementId)
+  if (target) {
+    target.classList.remove('reveal-on-scroll')
+
+    const alignSelectedProject = () => {
+      const stickyBottom = [...document.querySelectorAll<HTMLElement>('.topbar, .availability')]
+        .filter((element) => getComputedStyle(element).position === 'sticky')
+        .reduce((bottom, element) => {
+          const bounds = element.getBoundingClientRect()
+          return bounds.top <= bottom + 1 ? Math.max(bottom, bounds.bottom) : bottom
+        }, 0)
+
+      const targetTop = target.getBoundingClientRect().top + window.scrollY
+      window.scrollTo({ top: Math.max(0, targetTop - stickyBottom - 16), behavior: 'instant' as ScrollBehavior })
+    }
+
+    const earlierImages = [...document.querySelectorAll<HTMLImageElement>('.project-target img')]
+      .filter((image) => image.closest('.project-target') === target
+        || Boolean(image.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING))
+    earlierImages.forEach((image) => { image.loading = 'eager' })
+
+    void Promise.all([
+      document.fonts.ready,
+      ...earlierImages.map((image) => image.decode().catch(() => undefined)),
+    ]).then(() => {
+      requestAnimationFrame(() => requestAnimationFrame(alignSelectedProject))
     })
-  })
+  }
 }
