@@ -1,5 +1,6 @@
 import { gsap } from 'gsap'
 import { MotionPathPlugin } from 'gsap/MotionPathPlugin'
+import { viewportBounds, visibleProjectTarget } from './project-rocket-viewport'
 import './project-rocket.css'
 
 gsap.registerPlugin(MotionPathPlugin)
@@ -38,28 +39,9 @@ const rocket = `
     </g>
   </svg>`
 
-function viewportBounds() {
-  const viewport = window.visualViewport
-  const left = viewport?.offsetLeft ?? 0
-  const top = viewport?.offsetTop ?? 0
-  const width = viewport?.width ?? document.documentElement.clientWidth
-  const height = viewport?.height ?? window.innerHeight
-  return { left, top, width, height, right: left + width, bottom: top + height }
-}
-
 export function launchProjectRocket() {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
-  if (reducedMotion.matches) return
-
-  const projectLabel = document.querySelector<HTMLElement>('#projects .section-kicker')!
-  const projectsLink = document.querySelector<HTMLAnchorElement>('.hero-actions a[href="#projects"]')!
-  const navLink = document.querySelector<HTMLAnchorElement>('.main-nav a[href="#projects"]')!
-  const availability = document.querySelector<HTMLElement>('.availability')!
-  const fallback = document.createElement('a')
-  fallback.className = 'button button-primary project-rocket-link'
-  fallback.href = projectsLink.hash
-  fallback.textContent = 'Explore projects'
-  fallback.hidden = true
+  if (reducedMotion.matches || !visibleProjectTarget()) return
 
   const scene = document.createElement('div')
   scene.className = 'project-rocket-scene'
@@ -75,7 +57,7 @@ export function launchProjectRocket() {
     ${'<i class="project-rocket-smoke"></i>'.repeat(38)}
     ${'<i class="project-rocket-ember"></i>'.repeat(24)}
     ${'<i class="project-rocket-spark"></i>'.repeat(18)}`
-  document.body.append(fallback, scene)
+  document.body.append(scene)
 
   const craft = scene.querySelector<HTMLElement>('.project-rocket-craft')!
   const frames = craft.querySelector<HTMLElement>('.project-rocket-frames')!
@@ -89,7 +71,7 @@ export function launchProjectRocket() {
   const embers = [...scene.querySelectorAll<HTMLElement>('.project-rocket-ember')]
   const sparks = [...scene.querySelectorAll<HTMLElement>('.project-rocket-spark')]
   const listeners = new AbortController()
-  let flightScroll = window.scrollY
+  const launchScroll = window.scrollY
   let flight: gsap.core.Timeline | undefined
   const preflight = gsap.timeline({ paused: true })
   let model: { render(time?: number): void; dispose(): void } | undefined
@@ -105,17 +87,12 @@ export function launchProjectRocket() {
     if (scene.isConnected) model = mountRocketModel(craft)
   }).catch(() => { /* Keep the SVG silhouette if WebGL or the module is unavailable. */ })
 
-  const removeScene = () => {
-    model?.dispose()
-    model = undefined
-    scene.remove()
-  }
-
   const stop = () => {
     preflight.kill()
     flight?.kill()
-    removeScene()
-    fallback.remove()
+    model?.dispose()
+    model = undefined
+    scene.remove()
     listeners.abort()
   }
 
@@ -132,13 +109,10 @@ export function launchProjectRocket() {
 
   const planFlight = () => {
     const view = viewportBounds()
+    const box = visibleProjectTarget(view)
+    if (!box) return
+
     const { x, y } = launchPad(view)
-    const contentTop = Math.max(view.top, availability.getBoundingClientRect().bottom)
-    const target = [projectLabel, projectsLink, navLink].map(element => element.getBoundingClientRect())
-      .find((box, index) => box.width > 0 && box.left >= view.left && box.right <= view.right
-        && box.top >= (index === 2 ? view.top : contentTop + 22) && box.bottom + 21 < y)
-    fallback.hidden = Boolean(target)
-    const box = target ?? fallback.getBoundingClientRect()
     const cx = box.left + box.width / 2
     const cy = box.top + box.height / 2
     const rx = Math.max(12, Math.min(box.width / 2 + 26, cx - view.left - 16, view.right - cx - 16))
@@ -158,8 +132,11 @@ export function launchProjectRocket() {
   }
 
   const beginFlight = (elapsed = 0) => {
-    flightScroll = window.scrollY
     const path = planFlight()
+    if (!path) {
+      stop()
+      return
+    }
     trail.setAttribute('d', path.climb)
     orbit.setAttribute('d', path.orbit)
     gsap.set([trail, orbit], { opacity: 1, attr: { 'stroke-dashoffset': 1 } })
@@ -172,11 +149,7 @@ export function launchProjectRocket() {
     const timeline = gsap.timeline({
       paused: true,
       onUpdate: () => model?.render(timeline.time()),
-      onComplete: () => {
-        removeScene()
-        flight = undefined
-        if (fallback.hidden) stop()
-      },
+      onComplete: stop,
     })
     const flightLegs = [
       { path: path.climb, stroke: trail, at: 0, duration: climbTime, ease: 'power1.in' },
@@ -240,7 +213,8 @@ export function launchProjectRocket() {
   const resize = () => {
     if (!scene.isConnected) return
     if (!flight) {
-      placeCountdown()
+      if (visibleProjectTarget()) placeCountdown()
+      else stop()
       return
     }
     const elapsed = flight.time()
@@ -250,7 +224,7 @@ export function launchProjectRocket() {
 
   const options = { signal: listeners.signal }
   window.addEventListener('scroll', () => {
-    if (flight && Math.abs(window.scrollY - flightScroll) > 32) stop()
+    if (Math.abs(window.scrollY - launchScroll) > 32 || !visibleProjectTarget()) stop()
   }, { ...options, passive: true })
   window.addEventListener('wheel', stop, { ...options, passive: true })
   window.addEventListener('touchmove', stop, { ...options, passive: true })

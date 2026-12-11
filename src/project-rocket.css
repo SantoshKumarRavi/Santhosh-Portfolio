@@ -10,18 +10,6 @@
   pointer-events: none;
 }
 
-.project-rocket-link {
-  position: fixed;
-  top: 48%;
-  left: 24px;
-  z-index: 8;
-  transform: translateY(-50%);
-}
-
-.project-rocket-link[hidden] {
-  display: none;
-}
-
 .project-rocket-scene > * {
   position: absolute;
   top: 0;

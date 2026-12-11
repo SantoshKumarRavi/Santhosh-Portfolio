@@ -1,5 +1,6 @@
 import './style.css'
 import { trackPortfolioPageView } from './analytics'
+import { visibleProjectTarget } from './project-rocket-viewport'
 import { observeTextReveals } from './text-reveal'
 
 const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>'
@@ -240,16 +241,23 @@ if (selectedProject) {
 
 if (window.location.pathname === '/' || selectedProject) trackPortfolioPageView()
 
-if (!reducedMotion && !selectedProject) {
+if (!reducedMotion && window.location.pathname === '/') {
   const initialHash = location.hash
   const playWhenVisible = () => {
-    if (document.hidden) return
-    document.removeEventListener('visibilitychange', playWhenVisible)
-    void import('./project-rocket').then(({ launchProjectRocket }) => {
-      if (location.hash === initialHash) launchProjectRocket()
-    })
+    if (document.hidden) {
+      document.addEventListener('visibilitychange', playWhenVisible, { once: true })
+      return
+    }
+
+    // Let the browser restore its scroll position before measuring the viewport.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (location.hash !== initialHash || !visibleProjectTarget()) return
+      void import('./project-rocket').then(({ launchProjectRocket }) => {
+        if (location.hash === initialHash && !document.hidden) launchProjectRocket()
+      })
+    }))
   }
 
-  document.addEventListener('visibilitychange', playWhenVisible)
-  playWhenVisible()
+  if (document.readyState === 'complete') playWhenVisible()
+  else window.addEventListener('pageshow', playWhenVisible, { once: true })
 }

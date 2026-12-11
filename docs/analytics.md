@@ -22,6 +22,6 @@ The release passed `npm ci` and `npm run build`. A Chrome check with the Google 
 ## Portfolio changes included in this release
 
 1. Added a viewport-relative countdown and flight that targets the Projects heading or a visible Projects link on desktop and mobile.
-2. Moved the flight to GSAP MotionPath and added a lit Three.js rocket, exhaust, smoke, and a departure burst. Browsers without hardware-accelerated WebGL use pre-rendered frames of the same model. The launch starts on page refresh.
+2. Moved the flight to GSAP MotionPath and added a lit Three.js rocket, exhaust, smoke, and a departure burst. Browsers without hardware-accelerated WebGL use pre-rendered frames of the same model. On homepage load, the countdown starts only if a Projects heading or the main Projects link is visible after scroll restoration.
 3. Extended the countdown to five seconds and added a staggered homepage title entrance and scroll-triggered text reveals. The site honors the browser's reduced-motion preference.
 4. Added the dedicated Analytics property and production page-view tracking described above.
