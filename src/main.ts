@@ -1,6 +1,6 @@
 import './style.css'
 import { trackPortfolioPageView } from './analytics'
-import { visibleProjectTarget } from './project-rocket-viewport'
+import { visibleProjectsButton } from './project-rocket-viewport'
 import { observeTextReveals } from './text-reveal'
 
 const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>'
@@ -23,7 +23,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           <div class="eyebrow"><span>SOFTWARE ENGINEERING</span><span class="eyebrow-slash">/</span><span>3+ YEARS IN PRODUCTION</span></div>
           <h1 id="hero-title">Thoughtful<br>engineering.<br><em>Reliable <span class="hero-title-mobile-word">software.</span></em></h1>
           <p class="hero-intro">Software Developer with 3+ years building production AI-first products. Open to work and looking for opportunities.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#projects">See my projects ${arrow}</a><a class="resume-link" href="/Santhosh_Kumar_R_Resume.pdf" download>Download resume <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-actions"><a class="button button-primary" href="#projects" data-project-rocket-target>See my projects ${arrow}</a><a class="resume-link" href="/Santhosh_Kumar_R_Resume.pdf" download>Download resume <span aria-hidden="true">↗</span></a></div>
         </div>
         <div class="skill-map" role="group" aria-label="Core technologies across the engineering stack">
           <svg class="map-lines" viewBox="0 0 600 430" preserveAspectRatio="none" aria-hidden="true"><path d="M55 90 170 65 300 98 435 70 550 110M65 200 190 175 315 210 445 180 545 220M55 315 180 290 310 325 440 295 550 335M55 90l10 110-10 115M170 65l20 110-10 115M300 98l15 112-5 115M435 70l10 110-5 115M550 110l-5 110 5 115"/><circle cx="55" cy="90" r="3"/><circle cx="300" cy="98" r="3"/><circle cx="550" cy="110" r="3"/><circle cx="190" cy="175" r="3"/><circle cx="445" cy="180" r="3"/><circle cx="55" cy="315" r="3"/><circle cx="310" cy="325" r="3"/><circle cx="550" cy="335" r="3"/></svg>
@@ -241,8 +241,11 @@ if (selectedProject) {
 
 if (window.location.pathname === '/' || selectedProject) trackPortfolioPageView()
 
-if (!reducedMotion && window.location.pathname === '/') {
-  const initialHash = location.hash
+const initialHash = location.hash
+const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
+const opensSection = navigation?.type === 'navigate' && initialHash !== '' && initialHash !== '#top' && initialHash !== '#main'
+
+if (!reducedMotion && window.location.pathname === '/' && !opensSection) {
   const playWhenVisible = () => {
     if (document.hidden) {
       document.addEventListener('visibilitychange', playWhenVisible, { once: true })
@@ -251,7 +254,7 @@ if (!reducedMotion && window.location.pathname === '/') {
 
     // Let the browser restore its scroll position before measuring the viewport.
     requestAnimationFrame(() => requestAnimationFrame(() => {
-      if (location.hash !== initialHash || !visibleProjectTarget()) return
+      if (location.hash !== initialHash || !visibleProjectsButton()) return
       void import('./project-rocket').then(({ launchProjectRocket }) => {
         if (location.hash === initialHash && !document.hidden) launchProjectRocket()
       })

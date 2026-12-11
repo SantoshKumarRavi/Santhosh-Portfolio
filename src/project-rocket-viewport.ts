@@ -7,16 +7,13 @@ export function viewportBounds() {
   return { left, top, width, height, right: left + width, bottom: top + height }
 }
 
-export function visibleProjectTarget(view = viewportBounds()) {
+export function visibleProjectsButton(view = viewportBounds()) {
+  const button = document.querySelector<HTMLElement>('[data-project-rocket-target]')
+  if (!button || getComputedStyle(button).visibility !== 'visible') return
+
   const headerBottom = document.querySelector('.availability')?.getBoundingClientRect().bottom ?? view.top
   const visibleTop = Math.max(view.top, headerBottom)
-
-  // Only target Projects content. Sticky navigation can be visible on unrelated sections.
-  for (const selector of ['#projects .section-kicker', '.hero-actions a[href="#projects"]', '#projects .project-target h3']) {
-    for (const element of document.querySelectorAll(selector)) {
-      const box = element.getBoundingClientRect()
-      if (box.width > 0 && box.height > 0 && box.left >= view.left && box.right <= view.right
-        && box.top >= visibleTop && box.bottom <= view.bottom) return box
-    }
-  }
+  const box = button.getBoundingClientRect()
+  if (box.width > 0 && box.height > 0 && box.left >= view.left && box.right <= view.right
+    && box.top >= visibleTop && box.bottom <= view.bottom) return box
 }

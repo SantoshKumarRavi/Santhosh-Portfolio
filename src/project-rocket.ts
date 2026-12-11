@@ -1,6 +1,6 @@
 import { gsap } from 'gsap'
 import { MotionPathPlugin } from 'gsap/MotionPathPlugin'
-import { viewportBounds, visibleProjectTarget } from './project-rocket-viewport'
+import { viewportBounds, visibleProjectsButton } from './project-rocket-viewport'
 import './project-rocket.css'
 
 gsap.registerPlugin(MotionPathPlugin)
@@ -41,7 +41,7 @@ const rocket = `
 
 export function launchProjectRocket() {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
-  if (reducedMotion.matches || !visibleProjectTarget()) return
+  if (reducedMotion.matches || !visibleProjectsButton()) return
 
   const scene = document.createElement('div')
   scene.className = 'project-rocket-scene'
@@ -109,7 +109,7 @@ export function launchProjectRocket() {
 
   const planFlight = () => {
     const view = viewportBounds()
-    const box = visibleProjectTarget(view)
+    const box = visibleProjectsButton(view)
     if (!box) return
 
     const { x, y } = launchPad(view)
@@ -213,7 +213,7 @@ export function launchProjectRocket() {
   const resize = () => {
     if (!scene.isConnected) return
     if (!flight) {
-      if (visibleProjectTarget()) placeCountdown()
+      if (visibleProjectsButton()) placeCountdown()
       else stop()
       return
     }
@@ -224,7 +224,7 @@ export function launchProjectRocket() {
 
   const options = { signal: listeners.signal }
   window.addEventListener('scroll', () => {
-    if (Math.abs(window.scrollY - launchScroll) > 32 || !visibleProjectTarget()) stop()
+    if (Math.abs(window.scrollY - launchScroll) > 32 || !visibleProjectsButton()) stop()
   }, { ...options, passive: true })
   window.addEventListener('wheel', stop, { ...options, passive: true })
   window.addEventListener('touchmove', stop, { ...options, passive: true })
