@@ -53,7 +53,7 @@ export function launchProjectRocket() {
     </svg>
     <div class="project-rocket-shockwave"></div>
     <div class="project-rocket-craft"><div class="project-rocket-frames"></div>${rocket}</div>
-    <div class="project-rocket-countdown"><span>Launch in</span><strong>0${countdownSeconds}</strong></div>
+    <div class="project-rocket-countdown"><span>PROJECTS IN</span><strong>0${countdownSeconds}</strong></div>
     ${'<i class="project-rocket-smoke"></i>'.repeat(38)}
     ${'<i class="project-rocket-ember"></i>'.repeat(24)}
     ${'<i class="project-rocket-spark"></i>'.repeat(18)}`
