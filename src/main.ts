@@ -1,4 +1,6 @@
 import './style.css'
+import { trackPortfolioPageView } from './analytics'
+import { observeTextReveals } from './text-reveal'
 
 const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>'
 const projectShareButton = (slug: string, title: string) => `<button class="project-share-button" type="button" data-project-share="${slug}" aria-label="Copy link to ${title}" title="Copy project link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button>`
@@ -71,24 +73,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-if (!reducedMotion && 'IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible')
-        observer.unobserve(entry.target)
-      }
-    })
-  }, { threshold: 0.14, rootMargin: '0px 0px -36px 0px' })
-
-  document.querySelectorAll<HTMLElement>(
-    '.case-study, .result-strip, .approach-intro, .approach-list article, .toolkit-grid article, .timeline-row, .contact-inner',
-  ).forEach((element, index) => {
-    element.classList.add('reveal-on-scroll')
-    element.style.setProperty('--reveal-delay', `${(index % 3) * 90}ms`)
-    revealObserver.observe(element)
-  })
-
+if (!reducedMotion) {
   document.querySelectorAll<HTMLElement>('.skill-node').forEach((node, index) => {
     node.style.setProperty('--node-index', String(index))
   })
@@ -209,6 +194,9 @@ const projectRoutes: Record<string, { elementId: string; title: string; descript
 
 const projectSlug = window.location.pathname.match(/^\/projects\/([^/]+)\/?$/)?.[1]
 const selectedProject = projectSlug ? projectRoutes[projectSlug] : undefined
+const projectTarget = selectedProject ? document.getElementById(selectedProject.elementId) : null
+
+if (!reducedMotion) observeTextReveals(projectTarget)
 
 if (selectedProject) {
   window.history.scrollRestoration = 'manual'
@@ -222,10 +210,8 @@ if (selectedProject) {
   document.querySelector<HTMLMetaElement>('meta[name="twitter:title"]')?.setAttribute('content', document.title)
   document.querySelector<HTMLMetaElement>('meta[name="twitter:description"]')?.setAttribute('content', selectedProject.description)
 
-  const target = document.getElementById(selectedProject.elementId)
+  const target = projectTarget
   if (target) {
-    target.classList.remove('reveal-on-scroll')
-
     const alignSelectedProject = () => {
       const stickyBottom = [...document.querySelectorAll<HTMLElement>('.topbar, .availability')]
         .filter((element) => getComputedStyle(element).position === 'sticky')
@@ -250,4 +236,20 @@ if (selectedProject) {
       requestAnimationFrame(() => requestAnimationFrame(alignSelectedProject))
     })
   }
+}
+
+if (window.location.pathname === '/' || selectedProject) trackPortfolioPageView()
+
+if (!reducedMotion && !selectedProject) {
+  const initialHash = location.hash
+  const playWhenVisible = () => {
+    if (document.hidden) return
+    document.removeEventListener('visibilitychange', playWhenVisible)
+    void import('./project-rocket').then(({ launchProjectRocket }) => {
+      if (location.hash === initialHash) launchProjectRocket()
+    })
+  }
+
+  document.addEventListener('visibilitychange', playWhenVisible)
+  playWhenVisible()
 }

@@ -1,0 +1,29 @@
+@media (prefers-reduced-motion: no-preference) {
+  .text-reveal:not(.is-visible):not(:focus-within) {
+    opacity: 0;
+  }
+
+  .text-reveal.is-visible:not(:has(.text-reveal-line)):not(:focus-within) {
+    animation: text-reveal-rise .64s cubic-bezier(.2, .65, .24, 1) var(--text-delay, 0ms) backwards;
+  }
+
+  .text-reveal-line {
+    display: inline-block;
+    max-width: 100%;
+  }
+
+  .is-visible > .text-reveal-line {
+    animation: text-reveal-open .86s cubic-bezier(.2, .65, .24, 1)
+      calc(var(--text-delay, 0ms) + var(--line-delay, 0ms)) backwards;
+  }
+
+  @keyframes text-reveal-rise {
+    from { opacity: 0; transform: translateY(.65em); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes text-reveal-open {
+    from { opacity: 0; clip-path: inset(100% -.2em -.2em); transform: translateY(.4em); }
+    to { opacity: 1; clip-path: inset(-.2em); transform: translateY(0); }
+  }
+}
